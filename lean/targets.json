@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20270101-111616-6A00-TripodOrdinaryOnePositiveSide",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "89084763b2ade089d04153691def7a9c74deb3dd5e1d97eedfd38e268706a88a",
+      "source": {
+        "revision": "71311d9d8d4d771ea2b0df7c86664f56db3a49ce",
+        "path": "README.md",
+        "sha256": "80a114030c61dc0adaeb8e4778307937eab525b96bc078eac5bcfa4794b338f5",
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Section 3, page 8, Theorem 3.1, nonnegativity",
+        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui."
+      },
+      "reading": {
+        "en": {
+          "statement": "If $a=1$ or $b=1$, every coefficient of $F_{a,b,c}(q)$ is nonnegative.",
+          "title": "Nonnegativity with a positive ordinary branch",
+          "value": "Verify the full formula or coefficient assertion supplied by the authors for this signed family."
+        },
+        "zh": {
+          "statement": "若 $a=1$ 或 $b=1$，则 $F_{a,b,c}(q)$ 的每一项系数均非负。",
+          "title": "一条普通分支为正号时的非负性",
+          "value": "形式核验作者给出的带符号级数恒等式或系数断言。"
+        }
+      }
+    }
+  }
 }
