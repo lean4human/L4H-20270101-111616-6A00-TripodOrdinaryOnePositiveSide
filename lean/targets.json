@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "89084763b2ade089d04153691def7a9c74deb3dd5e1d97eedfd38e268706a88a",
-      "source": {
-        "revision": "71311d9d8d4d771ea2b0df7c86664f56db3a49ce",
-        "path": "README.md",
-        "sha256": "80a114030c61dc0adaeb8e4778307937eab525b96bc078eac5bcfa4794b338f5",
-        "authors": [
-          "George E. Andrews",
-          "Mohamed El Bachraoui"
-        ],
-        "locator": "Section 3, page 8, Theorem 3.1, nonnegativity",
-        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui."
-      },
       "reading": {
         "en": {
           "statement": "If $a=1$ or $b=1$, every coefficient of $F_{a,b,c}(q)$ is nonnegative.",
@@ -36,7 +23,44 @@
           "title": "一条普通分支为正号时的非负性",
           "value": "形式核验作者给出的带符号级数恒等式或系数断言。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "This is the universal sign assertion, including all-positive signs, the two choices of side order and degree zero. The source derives it from the three one-index expansions and the ordinary tripod case.",
+        "correspondence": {
+          "conclusion": "If $a=1$ or $b=1$, every coefficient of $F_{a,b,c}(q)$ is nonnegative.",
+          "correspondence": "This is the universal sign assertion, including all-positive signs, the two choices of side order and degree zero. The source derives it from the three one-index expansions and the ordinary tripod case.",
+          "definitions": "Use formal series over the integers, with $(u;q)_r=\\prod_{j=0}^{r-1}(1-uq^j)$ and the coefficientwise infinite version. All signs are in $\\{1,-1\\}$. The ordinary family is $F_{a,b,c}=\\sum_{m,n\\ge0}q^{m+n}/((aq;q)_m(bq;q)_n(cq^{m+n+1};q)_\\infty)$. The even and mixed families are obtained by replacing the denominator in this expression by $(aq^2;q^2)_m(bq^2;q^2)_n(cq^{2m+2n+1};q^2)_\\infty$ and the numerator by $q^{2m+2n}$ and $q^{m+2n}$, respectively.",
+          "hypotheses": "All degrees and summation indices are natural numbers. Signs are positive or negative one. Coefficients are integers.",
+          "reviewer": "site-review-DoxnZqHE7I4YrfZYxLfqXfi4aAgv4yaVNCUMtvhHuWs",
+          "scope": "All quantifiers in the source passage are preserved, including lower bounds on degrees and parity restrictions.",
+          "source_statement": "If $a=1$ or $b=1$, every coefficient of $F_{a,b,c}(q)$ is nonnegative."
+        },
+        "dependencies": "The target imports Mathlib's integer formal power series. All infinite source expressions are read at each coefficient degree by a finite sum and product.",
+        "domains": "All degrees and summation indices are natural numbers. Signs are positive or negative one. Coefficients are integers.",
+        "evidence": {
+          "audit_sha256": "4878f82518b8c54de8c9b544dadfbe83099e7bcff8c564c959612d4e1ee7e365",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d1c788069604bfbc09688e500a061573e6aa11a4a50cc15f382c0f0f393e6ac6"
+        },
+        "nonvacuity": "The constant coefficient of each of the three signed families is one. The stated finite computations reproduce the first eight coefficients.",
+        "preparer": "site-publication-71311d9d8d4d771ea2b0df7c86664f56db3a49ce",
+        "reviewer": "site-review-DoxnZqHE7I4YrfZYxLfqXfi4aAgv4yaVNCUMtvhHuWs",
+        "source_sha256": "80a114030c61dc0adaeb8e4778307937eab525b96bc078eac5bcfa4794b338f5",
+        "target_digest": "89084763b2ade089d04153691def7a9c74deb3dd5e1d97eedfd38e268706a88a"
+      },
+      "source": {
+        "authors": [
+          "George E. Andrews",
+          "Mohamed El Bachraoui"
+        ],
+        "locator": "Section 3, page 8, Theorem 3.1, nonnegativity",
+        "path": "README.md",
+        "prior_credit": "This statement is due to George E. Andrews and Mohamed El Bachraoui.",
+        "revision": "71311d9d8d4d771ea2b0df7c86664f56db3a49ce",
+        "sha256": "80a114030c61dc0adaeb8e4778307937eab525b96bc078eac5bcfa4794b338f5"
+      },
+      "state": "ready",
+      "target_digest": "89084763b2ade089d04153691def7a9c74deb3dd5e1d97eedfd38e268706a88a"
     }
   }
 }

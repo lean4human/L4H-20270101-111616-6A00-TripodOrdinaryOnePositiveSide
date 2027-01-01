@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Swapping the side indices reduces to a fixed positive branch. The three displayed single sums and the all-positive count give the four cases.",
+      "clause": "ordinary-positive-side",
+      "conclusion": "All ordinary coefficients are nonnegative integers for these signs.",
+      "definitions": "The finite coefficient extractor uses the corresponding side spacing, leading monomial weights and tower factors from the pinned displayed definition.",
+      "dependencies": "The defining double sum is locally finite. Geometric expansion and the cited product rearrangements use units with constant term one.",
+      "hypotheses": "The fixed sign choices and any stated positive branch or tower condition apply to the coefficientwise formal integer series.",
+      "nonvacuity": "The stated sign choices can all be substituted in the integer series. The explicitly checked low-degree values give an instance of the intended domain.",
+      "quantifiers": "All sign triples with at least one positive side branch and every coefficient degree.",
+      "scope_and_credit": "Andrews and El Bachraoui give this exact assertion in the frozen source. The stated coefficient comparison keeps the source's full degree range.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d1c788069604bfbc09688e500a061573e6aa11a4a50cc15f382c0f0f393e6ac6",
+  "repository": "lean4human/L4H-20270101-111616-6A00-TripodOrdinaryOnePositiveSide",
+  "reviewer_operation": "site-review-DoxnZqHE7I4YrfZYxLfqXfi4aAgv4yaVNCUMtvhHuWs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The assigned source proposition concerns all sign triples with at least one positive side branch and every coefficient degree. All ordinary coefficients are nonnegative integers for these signs. Swapping the side indices reduces to a fixed positive branch. The three displayed single sums and the all-positive count give the four cases. The Lean clause preserves those restrictions and makes the corresponding assertion on integer coefficients.",
+  "source_digest": "80a114030c61dc0adaeb8e4778307937eab525b96bc078eac5bcfa4794b338f5",
+  "target_id": "proposition"
+}
